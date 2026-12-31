@@ -1,0 +1,27 @@
+# CivicSetu — Software & Dependency Requirements
+# Team: Logic.Scripter | HackFusion 4.0
+
+## Runtime & System Requirements
+Node.js >= 18.0.0  (Verified on v26.15.1)
+npm >= 9.0.0
+Modern Browser (Chrome, Edge, Safari, Firefox) over HTTPS for microphone/camera/GPS
+
+## Backend Production Dependencies (01_Source_Code/Backend/package.json)
+dotenv@^16.4.5
+express@^4.19.2
+pg@^8.12.0
+# npm audit status: 0 known vulnerabilities across 83 resolved production packages
+
+## Frontend CDN Libraries (loaded in HTML; no build step required)
+Tailwind CSS 3.4.17 (https://cdn.tailwindcss.com/3.4.17)
+Lucide Icons 0.460.0 (https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js)
+Chart.js 4.4.1 (https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js)
+Leaflet 1.9.4 (https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/)
+Supabase JS 2.45.4 (https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4)
+Google Fonts: Manrope & Plus Jakarta Sans
+
+## External Services Required
+- Supabase PostgreSQL database + Supabase Auth (Email OTP)
+- Google Gemini API key (optional; enables natural voice agent, server STT/TTS, & Vision image verification)
+- CARTO / OpenStreetMap / Esri tile access (CARTO Voyager key optional; OSM & Esri keyless fallbacks included)
+- Render Web Service (recommended production hosting with automatic HTTPS)

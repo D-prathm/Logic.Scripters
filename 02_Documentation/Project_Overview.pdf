@@ -1,0 +1,140 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 6103 >>
+stream
+0.06 0.09 0.16 rg 0 742 612 72 re f
+BT /F2 20 Tf 1 1 1 rg 42 780 Td (CivicSetu - Project Overview) Tj ET
+BT /F1 10 Tf 0.58 0.77 0.99 rg 42 760 Td (Team Logic.Scripter  |  HackFusion 4.0  |  Community-Verified Civic Accountability Platform) Tj ET
+0.92 0.95 1.0 rg 40 712 532 20 re f
+0.12 0.34 0.88 rg 40 712 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 718 Td (1. Problem Statement) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 692 Td (Municipal grievance portals in India frequently suffer from misrouted complaints, premature) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 678.5 Td (closures without real repair proof, language and literacy barriers, poor mobile connectivity,) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 665.0 Td (duplicate reports, and repeated infrastructure failures with no accountability trail.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 647.5 Td (- Citizens cannot easily file complaints by voice in Marathi, Hindi, or English.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 634.3 Td (- Complaints often land in the wrong department or sit idle with no transparent SLA) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 621.0999999999999 Td (  tracking.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 607.8999999999999 Td (- Unverified closures erode public trust and leave recurring potholes, leaks, and power) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 594.6999999999998 Td (  hazards unfixed.) Tj ET
+0.92 0.95 1.0 rg 40 569.4999999999998 532 20 re f
+0.12 0.34 0.88 rg 40 569.4999999999998 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 575.4999999999998 Td (2. Proposed Solution: CivicSetu) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 549.4999999999998 Td (CivicSetu is a full-stack, security-hardened, voice-first civic grievance redressal platform) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 535.9999999999998 Td (built for Nanded Municipal Corporation \(16 talukas, 20 wards, 28 authoritative departments, 50) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 522.4999999999998 Td (complaint categories, 32 active officers\). Every complaint is routed automatically on the) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 508.9999999999998 Td (backend, tracked under business-hours SLA rules, verified using Gemini Vision and) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 495.4999999999998 Td (anti-spoofing checks, and kept transparent on a privacy-safe city-wide Civic Map.) Tj ET
+0.92 0.95 1.0 rg 40 465.9999999999998 532 20 re f
+0.12 0.34 0.88 rg 40 465.9999999999998 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 471.9999999999998 Td (3. Core Objectives) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 445.9999999999998 Td (- Enable illiterate or non-typing citizens to operate the portal through natural voice) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 432.7999999999998 Td (  conversation.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 419.5999999999998 Td (- Automate strict category-to-department routing with ward-first and lowest-workload) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 406.3999999999998 Td (  officer assignment.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 393.1999999999998 Td (- Enforce citizen-first privacy: strict tracking ownership vs anonymized city-wide map) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 379.99999999999983 Td (  \(~110 m GPS grid\).) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 366.79999999999984 Td (- Deliver all 7 HackFusion 4.0 extensions with real Node.js + Supabase PostgreSQL) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 353.59999999999985 Td (  persistence.) Tj ET
+0.92 0.95 1.0 rg 40 328.39999999999986 532 20 re f
+0.12 0.34 0.88 rg 40 328.39999999999986 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 334.39999999999986 Td (4. Key Implemented Features) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 308.39999999999986 Td (- Voice-First AI Assistant: Real Gemini function calling \(17 allowlisted tools\),) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 295.1999999999999 Td (  Marathi/Hindi/English STT & TTS, barge-in interruption, and End Conversation button with) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 281.9999999999999 Td (  unsubmitted-draft warning.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 268.7999999999999 Td (- AI Image Relevance Verification: Live Gemini Vision \(gemini-3.1-flash-lite\) checks) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 255.5999999999999 Td (  citizen evidence and officer resolution proofs; magic-byte check, SHA-256 LRU cache,) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 242.39999999999992 Td (  safe UNCERTAIN fallback.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 229.19999999999993 Td (- Automated Complaint Routing: 28 departments \(D001-D028\), 50 categories \(C001-C050\),) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 215.99999999999994 Td (  Cases A-F error handling, SLA-preserving admin reassignment, full assignment history.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 202.79999999999995 Td (- City-Wide Public Civic Map: Leaflet + CARTO/OSM/Esri showing all eligible public) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 189.59999999999997 Td (  complaints across all wards with status/category/ward filters and zero citizen PII.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 176.39999999999998 Td (- Authentication & Security: Supabase Email OTP + Change Login Email workflow, salted) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 163.2 Td (  scrypt staff auth, timingSafeEqual, per-account lockout, CSP, WAF, and 48/48 RLS-enabled) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 150.0 Td (  Supabase tables.) Tj ET
+0.92 0.95 1.0 rg 40 124.80000000000001 532 20 re f
+0.12 0.34 0.88 rg 40 124.80000000000001 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 130.8 Td (5. All Seven HackFusion 4.0 Extensions) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 104.80000000000001 Td (Ext 01 | Live Policy & Schema Changes \(V1-V4 atomic switch, validation rollback,) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 92.60000000000001 Td (idempotency\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 89.4 m 570 89.4 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 80.4 Td (Ext 02 | Adversarial Inputs & Prompt Injection \(<UNTRUSTED_DATA> envelope, genuine case) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 68.2 Td (preserved\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 65.0 m 570 65.0 l S
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 3664 >>
+stream
+0.12 0.34 0.88 rg 0 784 612 28 re f
+BT /F2 9 Tf 1 1 1 rg 42 794 Td (CivicSetu - Project Overview  |  Team Logic.Scripter) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 756 Td (Ext 03 | Dept Dependencies & Hand-Off Loops \(parallel/sequential tasks, loop detection,) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 743.8 Td (escalation\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 740.5999999999999 m 570 740.5999999999999 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 731.5999999999999 Td (Ext 04 | Field Verification & Anti-Spoofing \(SHA-256 reuse, GPS, timestamp,) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 719.3999999999999 Td (GREEN/YELLOW/RED\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 716.1999999999998 m 570 716.1999999999998 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 707.1999999999998 Td (Ext 05 | Silent Citizens & Poor Connectivity \(drafts, retry queue, reminders, silence never) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 694.9999999999998 Td (closes\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 691.7999999999997 m 570 691.7999999999997 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 682.7999999999997 Td (Ext 06 | Recurring Hotspots & Root Causes \(Scenario A duplicate vs Scenario B recurring) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 670.5999999999997 Td (hotspot\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 667.3999999999996 m 570 667.3999999999996 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 658.3999999999996 Td (Ext 07 | Reopening & Escalation \(SAME ID preserved, L1->L2->L3->L4 + simulated clock for) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 646.1999999999996 Td (demos\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 642.9999999999995 m 570 642.9999999999995 l S
+0.92 0.95 1.0 rg 40 621.9999999999995 532 20 re f
+0.12 0.34 0.88 rg 40 621.9999999999995 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 627.9999999999995 Td (6. Architecture & Benefits) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 601.9999999999995 Td (Stack: HTML5/Tailwind/Vanilla JS + Node.js/Express + Supabase PostgreSQL \(48 RLS tables\) +) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 588.4999999999995 Td (Google Gemini AI + Leaflet Maps + Render HTTPS hosting. Zero npm audit vulnerabilities across) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 574.9999999999995 Td (83 prod packages.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 557.4999999999995 Td (- Faster Resolution: Right officer receives each complaint immediately with balanced) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 544.2999999999995 Td (  workload.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 531.0999999999995 Td (- Higher Accountability: Tamper-evident audit chain, evidence review, and automatic L1-L4) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 517.8999999999994 Td (  escalations.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 504.6999999999994 Td (- Inclusive & Private: Works across Marathi, Hindi, English with strict citizen data) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 491.49999999999943 Td (  protection.) Tj ET
+0.92 0.95 1.0 rg 40 466.29999999999944 532 20 re f
+0.12 0.34 0.88 rg 40 466.29999999999944 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 472.29999999999944 Td (7. Honest Current Limitations) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 446.29999999999944 Td (- Manual live browser walkthrough after deploy is required for OTP, mic, camera, and real) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 433.09999999999945 Td (  map visuals.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 419.89999999999947 Td (- Indian government compliance \(GIGW 3.0, CERT-In 180-day logs, DPDP Act workflow, VAPT,) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 406.6999999999995 Td (  TOTP MFA\) requires external audit, antivirus upload scanning, and Render env key) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 393.4999999999995 Td (  rotation.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000217 00000 n 
+0000006372 00000 n 
+0000006508 00000 n 
+0000010224 00000 n 
+0000010360 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+10409
+%%EOF

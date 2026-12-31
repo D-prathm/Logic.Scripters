@@ -1,0 +1,709 @@
+/* ============================================================================
+ * CivicSetu Complaints Assistant — Professional Civic-Service Design System
+ * Clean municipal palette matching CivicSetu brand:
+ *   Surface: #FFFFFF / #F8FAFC | Accent: Royal Blue #1E56E0 | Teal #0D9488
+ *   Listening: Warm Amber #D97706 | Success: Emerald #059669 | Navy #0F172A
+ * Scoped strictly to Complaints Assistant & Voice controls (zero side effects).
+ * ============================================================================ */
+
+#v-assistant .card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #1e56e0;
+  border-radius: 20px;
+  box-shadow: 0 12px 32px -16px rgba(15, 23, 42, 0.16);
+}
+
+/* Text chat container — soft slate civic surface */
+#chat {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1rem;
+}
+
+#chat > div > div.bg-electric {
+  background: #1e56e0 !important;
+  color: #ffffff !important;
+  border-radius: 16px 16px 4px 16px !important;
+  box-shadow: 0 2px 6px rgba(30, 86, 224, 0.18);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+#chat > div > div.bg-soft {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px 16px 16px 4px !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Input area */
+#v-assistant #c-in {
+  border: 1.5px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 0.7rem 0.95rem;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.95rem;
+}
+
+#v-assistant #c-in:focus {
+  border-color: #1e56e0;
+  box-shadow: 0 0 0 3px rgba(30, 86, 224, 0.14);
+}
+
+#v-assistant #c-mic {
+  background: #1e56e0;
+  color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(30, 86, 224, 0.22);
+}
+
+#v-assistant #c-send {
+  background: #0f172a;
+  color: #ffffff;
+  border-radius: 14px;
+  font-weight: 700;
+}
+
+#v-assistant #c-send:hover {
+  background: #1e293b;
+}
+
+/* Main Voice Shell — calm, trustworthy municipal card */
+.cs-voice-shell {
+  background: #f8fafc;
+  color: #0f172a;
+  border: 1px solid #dbe4f0;
+  border-radius: 20px;
+  padding: 1.4rem 1.25rem 1.25rem;
+  box-shadow: 0 6px 20px -12px rgba(15, 23, 42, 0.12);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.cs-voice-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.cs-voice-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-align: left;
+}
+
+.cs-voice-brand-title {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 1.12rem;
+  line-height: 1.2;
+  color: #0f172a;
+}
+
+.cs-voice-brand-sub {
+  font-size: 0.8rem;
+  color: #475569;
+  font-weight: 500;
+}
+
+.cs-voice-langs {
+  display: inline-flex;
+  gap: 0.25rem;
+  background: #e2e8f0;
+  padding: 0.22rem;
+  border-radius: 999px;
+}
+
+.cs-voice-lang-btn {
+  min-height: 38px;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: #334155;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.cs-voice-lang-btn:hover {
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.cs-voice-lang-btn.is-active {
+  background: #1e56e0;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(30, 86, 224, 0.25);
+}
+
+/* Status Pill */
+.cs-voice-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.38rem 0.95rem;
+  border-radius: 999px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 0.95rem;
+}
+
+.cs-voice-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #1e56e0;
+  flex-shrink: 0;
+}
+
+.cs-voice-shell[data-state="listening"] .cs-voice-status-pill { background: #fffbeb; border-color: #fcd34d; color: #92400e; }
+.cs-voice-shell[data-state="listening"] .cs-voice-dot { background: #d97706; animation: cs-pulse-dot 1s infinite; }
+
+.cs-voice-shell[data-state="thinking"] .cs-voice-status-pill  { background: #eef2ff; border-color: #c7d2fe; color: #3730a3; }
+.cs-voice-shell[data-state="thinking"] .cs-voice-dot  { background: #4338ca; animation: cs-pulse-dot 0.9s infinite; }
+
+.cs-voice-shell[data-state="speaking"] .cs-voice-status-pill  { background: #f0fdfa; border-color: #99f6e4; color: #115e59; }
+.cs-voice-shell[data-state="speaking"] .cs-voice-dot  { background: #0d9488; animation: cs-pulse-dot 0.8s infinite; }
+
+.cs-voice-shell[data-state="submitting"] .cs-voice-status-pill { background: #eff6ff; border-color: #93c5fd; color: #1e40af; }
+.cs-voice-shell[data-state="submitting"] .cs-voice-dot { background: #2563eb; animation: cs-pulse-dot 0.7s infinite; }
+
+.cs-voice-shell[data-state="completed"] .cs-voice-status-pill { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+.cs-voice-shell[data-state="completed"] .cs-voice-dot { background: #059669; }
+
+.cs-voice-shell[data-state="error"] .cs-voice-status-pill     { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
+.cs-voice-shell[data-state="error"] .cs-voice-dot     { background: #dc2626; }
+
+@keyframes cs-pulse-dot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.6; }
+}
+
+/* Central Accessible Microphone Button */
+.cs-voice-orb-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0 0.65rem;
+}
+
+.cs-voice-orb-wrap {
+  position: relative;
+  width: 156px;
+  height: 156px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cs-voice-orb-ring {
+  position: absolute;
+  inset: -5px;
+  border-radius: 9999px;
+  border: 3px solid transparent;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.cs-voice-shell[data-state="listening"] .cs-voice-orb-ring {
+  opacity: 1;
+  border-color: #d97706;
+  animation: cs-orb-ripple 1.25s ease-out infinite;
+}
+
+.cs-voice-shell[data-state="speaking"] .cs-voice-orb-ring {
+  opacity: 1;
+  border-color: #0d9488;
+  animation: cs-orb-ripple 1.45s ease-out infinite;
+}
+
+.cs-voice-shell[data-state="thinking"] .cs-voice-orb-ring,
+.cs-voice-shell[data-state="submitting"] .cs-voice-orb-ring {
+  opacity: 1;
+  border-style: dashed;
+  border-color: #4338ca;
+  animation: cs-orb-spin 2.8s linear infinite;
+}
+
+@keyframes cs-orb-ripple {
+  0% { transform: scale(0.95); opacity: 0.85; }
+  100% { transform: scale(1.26); opacity: 0; }
+}
+
+@keyframes cs-orb-spin {
+  to { transform: rotate(360deg); }
+}
+
+.cs-voice-orb {
+  width: 138px;
+  height: 138px;
+  border-radius: 9999px;
+  border: 4px solid #ffffff;
+  background: linear-gradient(150deg, #2563eb 0%, #1e56e0 55%, #1e3a8a 100%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  cursor: pointer;
+  box-shadow: 0 14px 28px -8px rgba(30, 86, 224, 0.45);
+  transition: transform 0.16s ease, background 0.2s ease, box-shadow 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.cs-voice-orb:hover { transform: scale(1.03); }
+.cs-voice-orb:active { transform: scale(0.97); }
+.cs-voice-orb:focus-visible { outline: 3px solid #0f172a; outline-offset: 4px; }
+
+.cs-voice-shell[data-state="listening"] .cs-voice-orb {
+  background: linear-gradient(150deg, #f59e0b 0%, #d97706 60%, #b45309 100%);
+  box-shadow: 0 14px 30px -8px rgba(217, 119, 6, 0.5);
+}
+
+.cs-voice-shell[data-state="speaking"] .cs-voice-orb {
+  background: linear-gradient(150deg, #14b8a6 0%, #0d9488 60%, #0f766e 100%);
+  box-shadow: 0 14px 30px -8px rgba(13, 148, 136, 0.45);
+}
+
+.cs-voice-shell[data-state="thinking"] .cs-voice-orb,
+.cs-voice-shell[data-state="submitting"] .cs-voice-orb {
+  background: linear-gradient(150deg, #6366f1 0%, #4338ca 65%, #3730a3 100%);
+}
+
+.cs-voice-shell[data-state="completed"] .cs-voice-orb {
+  background: linear-gradient(150deg, #10b981 0%, #059669 65%, #047857 100%);
+}
+
+.cs-voice-shell[data-state="error"] .cs-voice-orb {
+  background: linear-gradient(150deg, #ef4444 0%, #dc2626 65%, #991b1b 100%);
+}
+
+.cs-voice-orb-label {
+  font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 1.15;
+  padding: 0 0.45rem;
+}
+
+/* Waveform Bars */
+.cs-voice-bars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 28px;
+  margin-top: 0.65rem;
+}
+
+.cs-voice-bar {
+  width: 5px;
+  height: 6px;
+  border-radius: 999px;
+  background: #cbd5e1;
+  transition: height 0.12s ease, background-color 0.2s ease;
+}
+
+.cs-voice-shell[data-state="listening"] .cs-voice-bar {
+  background: #d97706;
+  animation: cs-bar-bounce 0.72s ease-in-out infinite;
+}
+
+.cs-voice-shell[data-state="speaking"] .cs-voice-bar {
+  background: #0d9488;
+  animation: cs-bar-bounce 0.85s ease-in-out infinite;
+}
+
+.cs-voice-bar:nth-child(2) { animation-delay: 0.1s; }
+.cs-voice-bar:nth-child(3) { animation-delay: 0.22s; }
+.cs-voice-bar:nth-child(4) { animation-delay: 0.34s; }
+.cs-voice-bar:nth-child(5) { animation-delay: 0.16s; }
+.cs-voice-bar:nth-child(6) { animation-delay: 0.28s; }
+.cs-voice-bar:nth-child(7) { animation-delay: 0.06s; }
+
+@keyframes cs-bar-bounce {
+  0%, 100% { height: 6px; }
+  50% { height: 26px; }
+}
+
+.cs-voice-hint {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #334155;
+  margin: 0.3rem 0 0;
+  min-height: 1.4rem;
+}
+
+.cs-voice-mode-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #475569;
+  background: #e2e8f0;
+  padding: 0.22rem 0.7rem;
+  border-radius: 999px;
+  margin-top: 0.45rem;
+}
+
+/* Live Caption Box */
+.cs-voice-caption {
+  margin-top: 0.95rem;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #1e56e0;
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  text-align: left;
+  min-height: 66px;
+}
+
+.cs-voice-caption-role {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #1e56e0;
+  margin-bottom: 0.2rem;
+}
+
+.cs-voice-caption-text {
+  font-size: 1rem;
+  line-height: 1.48;
+  color: #0f172a;
+  font-weight: 500;
+  margin: 0;
+}
+
+.cs-voice-interim {
+  margin-top: 0.5rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+  color: #b45309;
+  font-weight: 600;
+}
+
+/* Action feedback pill */
+.cs-voice-action-pill {
+  margin-top: 0.7rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 12px;
+  background: #ecfdf5;
+  border: 1px solid #6ee7b7;
+  color: #065f46;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+/* Controls Row */
+.cs-voice-controls {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.95rem;
+}
+
+.cs-voice-ctrl-btn {
+  min-height: 48px;
+  padding: 0.45rem 0.5rem;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  touch-action: manipulation;
+}
+
+.cs-voice-ctrl-btn:hover:not(:disabled) {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: #1e3a8a;
+}
+
+.cs-voice-ctrl-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.cs-voice-ctrl-btn.is-toggled {
+  background: #fef3c7;
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
+.cs-voice-meta-row {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  font-size: 0.78rem;
+  color: #475569;
+}
+
+.cs-voice-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.cs-voice-notice {
+  margin-top: 0.8rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 12px;
+  background: #fffbeb;
+  color: #78350f;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-align: left;
+  border: 1px solid #f59e0b;
+}
+
+.cs-voice-config-note {
+  margin-top: 0.7rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 12px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  font-size: 0.77rem;
+  text-align: left;
+}
+
+/* Confirmation Card */
+.cs-voice-confirm-card {
+  background: #ffffff;
+  color: #0f172a;
+  border: 2px solid #1e56e0;
+  border-radius: 16px;
+  padding: 1.1rem;
+  margin-top: 0.9rem;
+  text-align: left;
+  box-shadow: 0 8px 20px -10px rgba(15, 23, 42, 0.14);
+}
+
+.cs-voice-confirm-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.48rem 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.92rem;
+}
+
+.cs-voice-confirm-row:last-of-type { border-bottom: 0; }
+
+.cs-voice-confirm-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.9rem;
+}
+
+.cs-voice-yes-btn {
+  min-height: 50px;
+  border-radius: 12px;
+  border: 0;
+  background: #059669;
+  color: #ffffff;
+  font-size: 0.96rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.cs-voice-yes-btn:hover { background: #047857; }
+
+.cs-voice-no-btn {
+  min-height: 50px;
+  border-radius: 12px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.94rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cs-voice-no-btn:hover { background: #f8fafc; }
+
+/* Complaint ID Receipt Card */
+.cs-voice-receipt-card {
+  background: #ecfdf5;
+  color: #064e3b;
+  border: 2px solid #10b981;
+  border-radius: 16px;
+  padding: 1.2rem;
+  margin-top: 0.9rem;
+  text-align: center;
+}
+
+.cs-voice-receipt-id {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: clamp(1.3rem, 5vw, 1.9rem);
+  font-weight: 900;
+  color: #1e3a8a;
+  letter-spacing: 0.04em;
+  background: #ffffff;
+  border: 2px solid #93c5fd;
+  border-radius: 12px;
+  padding: 0.6rem 1rem;
+  margin: 0.65rem auto;
+  display: inline-block;
+}
+
+/* Home Voice-Mode Launch Card — matches CivicSetu Navy/Royal/Teal palette */
+.cs-voice-home-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  border: 1px solid #1e40af;
+  border-radius: 18px;
+  padding: 1.15rem 1.35rem;
+  background: linear-gradient(135deg, #0f172a 0%, #1e56e0 65%, #0d9488 100%);
+  color: #ffffff;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 12px 26px -10px rgba(30, 86, 224, 0.35);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.cs-voice-home-cta:hover { transform: translateY(-2px); }
+
+.cs-voice-home-cta-mic {
+  width: 58px;
+  height: 58px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Global Floating Voice Pill */
+.cs-voice-fab {
+  position: fixed;
+  left: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 65;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  padding: 0.5rem 1rem 0.5rem 0.6rem;
+  border-radius: 999px;
+  border: 2px solid #ffffff;
+  background: #1e56e0;
+  color: #ffffff;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 0.88rem;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.28);
+  transition: transform 0.16s ease, background-color 0.2s ease;
+  touch-action: manipulation;
+}
+
+.cs-voice-fab:hover { transform: translateY(-2px); }
+.cs-voice-fab.is-listening { background: #d97706; animation: cs-fab-pulse 1.1s ease-in-out infinite; }
+.cs-voice-fab.is-speaking  { background: #0d9488; }
+
+@keyframes cs-fab-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(217, 119, 6, 0.5), 0 10px 24px rgba(15, 23, 42, 0.28); }
+  50% { box-shadow: 0 0 0 10px rgba(217, 119, 6, 0), 0 10px 24px rgba(15, 23, 42, 0.28); }
+}
+
+.cs-voice-fab-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 640px) {
+  .cs-voice-shell { padding: 1.1rem 0.9rem 1rem; border-radius: 16px; }
+  .cs-voice-top { flex-direction: column; align-items: center; text-align: center; }
+  .cs-voice-brand { justify-content: center; text-align: center; }
+  .cs-voice-orb-wrap { width: 146px; height: 146px; }
+  .cs-voice-orb { width: 130px; height: 130px; }
+  .cs-voice-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cs-voice-confirm-actions { grid-template-columns: 1fr; }
+  .cs-voice-fab { left: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); min-height: 48px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-voice-orb-ring, .cs-voice-bar, .cs-voice-dot, .cs-voice-fab.is-listening { animation: none !important; }
+}
+
+/* End Conversation button (Task 1) */
+.cs-voice-end-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  white-space: nowrap;
+}
+.cs-voice-end-btn:hover {
+  background: #fee2e2;
+  border-color: #f87171;
+}
+.cs-voice-end-ctrl {
+  border-color: #fecaca !important;
+  color: #b91c1c !important;
+  background: #fef2f2 !important;
+}
+.cs-voice-end-ctrl:hover {
+  background: #fee2e2 !important;
+}

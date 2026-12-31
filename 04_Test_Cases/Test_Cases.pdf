@@ -1,0 +1,141 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 7605 >>
+stream
+0.06 0.09 0.16 rg 0 742 612 72 re f
+BT /F2 20 Tf 1 1 1 rg 42 780 Td (CivicSetu - Test Cases & Verification Report) Tj ET
+BT /F1 10 Tf 0.58 0.77 0.99 rg 42 760 Td (Team Logic.Scripter  |  14/14 Automated Suites PASSED \(0 Failed\)  |  Live Supabase & Gemini Vision Verified) Tj ET
+0.92 0.95 1.0 rg 40 712 532 20 re f
+0.12 0.34 0.88 rg 40 712 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 718 Td (1. Automated Test Summary) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 692 Td (Total Automated Suites Executed: 14 PASSED, 0 FAILED \(isolated mock DB + live read-only) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 678.5 Td (Supabase & Gemini Vision checks\). Dependency Audit \(npm audit\): 0 vulnerabilities across 83) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 665.0 Td (production packages.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 647.5 Td (Mutating DB tests \(assignment.test.js, secure.test.js, security.test.js,) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 634.0 Td (accountability.test.js\) were intentionally SKIPPED against production Supabase and should be) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 44 620.5 Td (run only against a disposable TEST_DATABASE_URL.) Tj ET
+0.92 0.95 1.0 rg 40 591.0 532 20 re f
+0.12 0.34 0.88 rg 40 591.0 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 597.0 Td (2. Functional & Extension Test Cases) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 571.0 Td (TC-01 | Tasks 1-3 \(tasks-1-4.test.js\) | End Conv, AbortController, live Gemini Vision) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 558.8 Td (\(gemini-3.1-flash-lite\), caching, Change email | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 555.5999999999999 m 570 555.5999999999999 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 546.5999999999999 Td (TC-02 | Ext 01 \(policy.test.js\) | V1-V4 policy switch, invalid_V3 rollback, local rules,) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 534.3999999999999 Td (idempotency | PASS \(12/12\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 531.1999999999998 m 570 531.1999999999998 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 522.1999999999998 Td (TC-03 | Ext 02 \(prompt-injection.test.js\) | Prompt override, priv escalation, data) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 509.99999999999983 Td (isolation, genuine preserved | PASS \(9/9\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 506.79999999999984 m 570 506.79999999999984 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 497.79999999999984 Td (TC-04 | Ext 03 \(workflow.test.js\) | Sequential unlock, parallel tasks, hand-off loop alert,) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 485.59999999999985 Td (rollback | PASS \(10/10\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 482.39999999999986 m 570 482.39999999999986 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 473.39999999999986 Td (TC-05 | Ext 04 \(extensions-04-07.test.js\) | GREEN repair, RED reuse/cross-complaint/GPS,) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 461.1999999999999 Td (fair missing timestamp | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 457.9999999999999 m 570 457.9999999999999 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 448.9999999999999 Td (TC-06 | Ext 05 \(extensions-04-07.test.js\) | Drafts, idempotent keys, info requests, silent) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 436.7999999999999 Td (reminders, no auto-close | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 433.5999999999999 m 570 433.5999999999999 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 424.5999999999999 Td (TC-07 | Ext 06 \(extensions-04-07.test.js\) | Scenario A \(duplicate cluster\) vs Scenario B) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 412.3999999999999 Td (\(recurring hotspot\) | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 409.19999999999993 m 570 409.19999999999993 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 400.19999999999993 Td (TC-08 | Ext 07 \(extensions-04-07.test.js\) | Dispute SAME ID, L1->L2->L3->L4 simulated clock,) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 387.99999999999994 Td (single trigger | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 384.79999999999995 m 570 384.79999999999995 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 375.79999999999995 Td (TC-09 | Routing \(routing.test.js\) | 28 depts, 50/50 categories exact map, Cases A-E,) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 363.59999999999997 Td (ward-first & workload | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 360.4 m 570 360.4 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 351.4 Td (TC-10 | SLA Engine \(sla.test.js\) | Mon-Sat 9:45-18:15 IST, Sundays, holidays, extensions |) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 339.2 Td (PASS \(12/12\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 336.0 m 570 336.0 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 327.0 Td (TC-11 | Stress Check \(all-three-extensions.test.js\) | 24,000 policy_cases.csv rows, 0 false) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 314.8 Td (positives | PASS \(7/7\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 311.6 m 570 311.6 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 302.6 Td (TC-12 | Voice AI \(voice-assistant.test.js\) | 17 tools, mr/hi/en, context nav, confirm guard,) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 290.40000000000003 Td (off-topic redirect | PASS \(11/11\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 287.20000000000005 m 570 287.20000000000005 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 278.20000000000005 Td (TC-13 | Integration/Upgrade/Stage1-2 | Unique CIV IDs, zero DROP TABLE, 16 talukas, offline) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 266.00000000000006 Td (meta | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 262.80000000000007 m 570 262.80000000000007 l S
+0.92 0.95 1.0 rg 40 241.80000000000007 532 20 re f
+0.12 0.34 0.88 rg 40 241.80000000000007 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 247.80000000000007 Td (3. Security & Privacy Test Cases) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 221.80000000000007 Td (SEC-01 | security-audit-fixes.test.js | Constant-time safeEqual\(\) & per-staff_id brute-force) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 209.60000000000008 Td (lockout | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 206.4000000000001 m 570 206.4000000000001 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 197.4000000000001 Td (SEC-02 | security-audit-fixes.test.js | Binary magic-byte check blocks spoofed <script>) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 185.2000000000001 Td (disguised as PNG/JPEG | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 182.0000000000001 m 570 182.0000000000001 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 173.0000000000001 Td (SEC-03 | security-audit-fixes.test.js | IDOR closed on GET /api/policy/ticket-history/:id &) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 160.80000000000013 Td (officer SLA scope | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 157.60000000000014 m 570 157.60000000000014 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 148.60000000000014 Td (SEC-04 | security-audit-fixes.test.js | Body token rejected; CSP, PP, XFO=DENY, nosniff,) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 136.40000000000015 Td (WAF, /api/reset off | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 133.20000000000016 m 570 133.20000000000016 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 124.20000000000014 Td (SEC-05 | city-map.test.js | 3 citizens \(A/B/C\): public map shows all eligible, hides) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 112.00000000000014 Td (private/sensitive | PASS \(5/5\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 108.80000000000014 m 570 108.80000000000014 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 99.80000000000014 Td (SEC-06 | city-map.test.js | Zero PII leaked; GPS generalized to 3 decimals \(~110m\); Tracking) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 87.60000000000014 Td (isolated | PASS \(5/5\)) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 84.40000000000013 m 570 84.40000000000013 l S
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 75.40000000000013 Td (SEC-07 | Live Supabase Check | Read-only verify: 48/48 public tables RLS enabled; 25/27) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1887 >>
+stream
+0.12 0.34 0.88 rg 0 784 612 28 re f
+BT /F2 9 Tf 1 1 1 rg 42 794 Td (CivicSetu - Test Cases & Verification Report  |  Team Logic.Scripter) Tj ET
+BT /F1 8.8 Tf 0.1 0.15 0.22 rg 46 756 Td (public map eligible | PASS) Tj ET
+0.88 0.91 0.95 RG 0.5 w 44 752.8 m 570 752.8 l S
+0.92 0.95 1.0 rg 40 731.8 532 20 re f
+0.12 0.34 0.88 rg 40 731.8 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 737.8 Td (4. Sample Test Data Included) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 711.8 Td (- department_directory.csv - 28 authoritative government departments \(D001-D028\).) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 698.5999999999999 Td (- grievance_category_master.csv - 50 official complaint categories \(C001-C050\) mapped to) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 685.3999999999999 Td (  departments.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 672.1999999999998 Td (- v4_local_rules.csv - Local taluka override rules for testing Ext 01 & SLA precedence.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 658.9999999999998 Td (- v4_fields.csv - Dynamic intake field definitions \(text, integer, boolean, enum\).) Tj ET
+0.92 0.95 1.0 rg 40 633.7999999999997 532 20 re f
+0.12 0.34 0.88 rg 40 633.7999999999997 4 20 re f
+BT /F2 11.5 Tf 0.06 0.09 0.16 rg 52 639.7999999999997 Td (5. Pending Manual Browser & Production Checks) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 613.7999999999997 Td (- Post-login visual walkthrough of Civic Map tiles, Voice mic on mobile HTTPS, and AI) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 600.5999999999997 Td (  photo UI messages.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 587.3999999999996 Td (- Supabase Auth live email-change verification link delivery check.) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 574.1999999999996 Td (- Set Render env vars: NODE_ENV=production, DATA_KEY, AUDIT_KEY, URL_SIGNING_KEY,) Tj ET
+BT /F1 9.5 Tf 0.15 0.2 0.28 rg 52 560.9999999999995 Td (  DB_CA_CERT.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000217 00000 n 
+0000007874 00000 n 
+0000008010 00000 n 
+0000009949 00000 n 
+0000010085 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+10134
+%%EOF
